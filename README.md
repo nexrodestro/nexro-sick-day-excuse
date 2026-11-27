@@ -5,8 +5,8 @@ call in sick — the funniest excuse landable in one breath, and nothing else.
 
 ## The line
 
-> My building's elevator stopped at the 14th floor this morning. My
-> building has nine floors. I am staying home until it brings me back.
+> My building's elevator stopped at the 14th floor. My building has nine
+> floors.
 
 ## How it works
 
